@@ -2,7 +2,7 @@
 
 Soy estudiante de segundo año de la **Tecnicatura en Desarrollo Web** de la Universidad Nacional del Comahue. Vivo en Neuquén, Argentina, y desarrollo aplicaciones web con foco en **PHP, Laravel y JavaScript**.
 
-Me interesa construir productos útiles, con reglas de negocio claras, bases de datos bien modeladas e interfaces fáciles de usar. Busco mi primera oportunidad profesional en desarrollo web.
+Me interesa construir productos útiles, con reglas de negocio claras, bases de datos bien modeladas e interfaces fáciles de usar.
 
 ## Proyectos
 
