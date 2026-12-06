@@ -8,7 +8,7 @@ Me interesa construir productos útiles, con reglas de negocio claras, bases de 
 
 | Proyecto | Qué hice | Tecnologías |
 | --- | --- | --- |
-| [ReparoTodo](https://github.com/lautyMonte/reparoTodo) | Plataforma desarrollada en equipo para conectar clientes con profesionales de oficio. Implementé reseñas de trabajos finalizados y el portafolio público de los profesionales, con reglas que limitan quién puede reseñar o mostrar cada trabajo. | PHP, Laravel, Eloquent, MariaDB |
+| [ReparoTodo](https://github.com/fpalmadev/reparoTodo) · [Original del equipo](https://github.com/lautyMonte/reparoTodo) | Plataforma desarrollada en equipo para conectar clientes con profesionales de oficio. Trabajé en reseñas de trabajos finalizados y el portafolio público de los profesionales, con reglas que limitan quién puede reseñar o mostrar cada trabajo. | PHP, Laravel, Eloquent, MariaDB |
 | [El Pepino Loco](https://github.com/fpalmadev/el-pepino-loco) · [Demo en vivo](https://fpalmadev.github.io/el-pepino-loco/) | Catálogo con filtros, ofertas, carrito persistente y confirmación simulada. Proyecto académico de frontend; no recibe pedidos reales. | HTML, CSS, JavaScript, localStorage |
 
 ## Tecnologías y herramientas
